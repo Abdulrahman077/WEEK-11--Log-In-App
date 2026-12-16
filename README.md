@@ -1,16 +1,144 @@
-# React + Vite
+# NEXORA – Full Stack Login Application
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+NEXORA is a responsive full-stack login application developed using React, Node.js, and Express.js. It provides a user-friendly login interface with frontend validation, backend authentication, and automatic dashboard navigation.
 
-Currently, two official plugins are available:
+## 🚀 Technologies Used
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+### Frontend
+- React.js
+- Vite
+- JavaScript
+- Axios
+- React Router DOM
+- CSS3
 
-## React Compiler
+### Backend
+- Node.js
+- Express.js
+- CORS
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## ✨ Features
 
-## Expanding the ESLint configuration
+- Responsive and modern login interface.
+- Email format validation.
+- Password length validation.
+- Backend authentication using mock credentials.
+- Frontend and backend integration using Axios.
+- Error handling for invalid login credentials.
+- Loading state during login requests.
+- Automatic navigation to the Dashboard after successful login.
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## 📁 Project Structure
+
+```text
+week-11-login-app/
+│
+├── backend/
+│   ├── server.js
+│   ├── package.json
+│   └── package-lock.json
+│
+├── public/
+│
+├── src/
+│   ├── components/
+│   │   └── Login.jsx
+│   │
+│   ├── pages/
+│   │   └── Dashboard.jsx
+│   │
+│   ├── assets/
+│   │
+│   ├── App.jsx
+│   ├── App.css
+│   ├── index.css
+│   └── main.jsx
+│
+├── .gitignore
+├── index.html
+├── package.json
+└── vite.config.js
+```
+
+## 🔐 Demo Login Credentials
+
+Use the following credentials to test the application:
+
+| Field | Value |
+|---|---|
+| Email | admin@nexora.com |
+| Password | 123456 |
+
+**Note:** This project uses static mock credentials. It does not use a database or production authentication system.
+
+## ⚙️ Installation and Setup
+
+### 1. Clone the Repository
+
+```bash
+git clone https://github.com/Abdulrahman077/WEEK-11--Log-In-App.git
+```
+
+### 2. Install Frontend Dependencies
+
+```bash
+cd WEEK-11--Log-In-App
+npm install
+```
+
+### 3. Install Backend Dependencies
+
+Open a second terminal:
+
+```bash
+cd backend
+npm install
+```
+
+### 4. Start the Backend Server
+
+From the backend folder:
+
+```bash
+npm run dev
+```
+
+Backend runs at:
+
+`http://localhost:5000`
+
+### 5. Start the Frontend Server
+
+From the main project folder:
+
+```bash
+npm run dev
+```
+
+Frontend runs at:
+
+`http://localhost:5173`
+
+## 🧪 Testing
+
+The application supports the following test cases:
+
+- Valid email and password – Login successful.
+- Invalid password – Displays an error message.
+- Empty email – Displays email validation.
+- Invalid email format – Displays validation error.
+- Short password – Displays password length validation.
+
+## 👨‍💻 Developer
+
+**Abdulrahman**
+
+GitHub: [Abdulrahman077](https://github.com/Abdulrahman077)
+
+## 📌 Project Information
+
+**Project:** Week 11 – Login Page
+
+**Application Name:** NEXORA
+
+**Type:** Full Stack Web Application
